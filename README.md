@@ -26,22 +26,19 @@
 - I like `vibe coding`, anime, and especially Chinese animation from recent years
 - I also spend time building strange side quests: embedded gadgets, network gateways, and quant systems
 
-## Projects
+## Selected projects
 
-- [GemStar](https://github.com/JustHappyLab/GemStar)  
-  AI-driven automated quantitative research framework. FSM-driven multi-agent daily pipeline: data quality → factor monitoring → strategy generation → backtesting → review
+- [ComfyUI Prism](https://github.com/jiaqianjing/ComfyUI-Prism)  
+  Generate and edit images in ComfyUI with OpenAI and Google Nano Banana. The README shows both workflows in action.
+- [SwipeSay](https://github.com/jiaqianjing/SwipeSay)  
+  A macOS translator that reads the paragraph around your selection and saves the phrases worth learning.
+- [Monkey · 盲 key](https://github.com/jiaqianjing/monkey)  
+  An open-source Pinyin input method for macOS. Type in Chinese, preview the English, and insert it without leaving the text field.
 
-- [ComfyUI-MidjourneyHub](https://github.com/jiaqianjing/ComfyUI-MidjourneyHub)  
-  Brings several commercial image generation tools into `ComfyUI`
+### ML research
 
-- [digital_human_tools](https://github.com/jiaqianjing/digital_human_tools)  
-  An early digital human toolbox. Probably a bit outdated now, but still part of the lore
-
-- [wq](https://github.com/jiaqianjing/wq)  
-  An agent for automating research on `WorldQuant Brain`
-
-- [OQuant](https://github.com/jiaqianjing/OQuant)  
-  A quant platform focused on the A-share market
+- [CPT → SFT → GRPO](https://github.com/jiaqianjing/cpt-sft-grpo-med-zh)  
+  A Chinese medical LLM case study that measures what each training stage adds, with model weights, training curves, and an ablation report.
 
 ## Current Interests
 
